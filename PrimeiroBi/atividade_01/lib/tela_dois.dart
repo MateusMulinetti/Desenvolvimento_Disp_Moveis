@@ -22,7 +22,7 @@ class TelaDois extends StatelessWidget {
               width: 100,
               height: 100,
               decoration: const BoxDecoration(
-                image: DecorationImage(image: AssetImage('images/papel.png')),
+                image: DecorationImage(image: AssetImage('assets/images/papel.png')),
               ),
             ),
             const SizedBox(height: 10),
@@ -39,7 +39,7 @@ class TelaDois extends StatelessWidget {
               width: 100,
               height: 100,
               decoration: const BoxDecoration(
-                image: DecorationImage(image: AssetImage('images/pedra.png')),
+                image: DecorationImage(image: AssetImage('assets/images/pedra.png')),
               ),
             ),
             const SizedBox(height: 10),
@@ -57,7 +57,7 @@ class TelaDois extends StatelessWidget {
               height: 100,
               decoration: const BoxDecoration(
                 image: DecorationImage(
-                  image: AssetImage('images/icons8-perder-48.png'),
+                  image: AssetImage('assets/images/icon_derrota.png'),
                   fit: BoxFit.contain,
                 ),
               ),
@@ -73,7 +73,7 @@ class TelaDois extends StatelessWidget {
             const SizedBox(height: 20),
             ElevatedButton(
               onPressed: () {
-                // Vazio pois o professor pediu apenas o visual
+                // vazio pois o professor pediu apenas o visual
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.red,

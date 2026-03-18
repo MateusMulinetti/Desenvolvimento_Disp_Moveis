@@ -49,7 +49,7 @@ class _MyHomePageState extends State<MyHomePage> {
               height: 125,
               decoration: const BoxDecoration(
                 image: DecorationImage(
-                  image: AssetImage('images/padrao.png'),
+                  image: AssetImage('assets/images/padrao.png'),
                   fit: BoxFit.contain,
                 ),
               ),
@@ -77,7 +77,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     height: 90,
                     decoration: const BoxDecoration(
                       image: DecorationImage(
-                        image: AssetImage('images/pedra.png'),
+                        image: AssetImage('assets/images/pedra.png'),
                         fit: BoxFit.contain,
                       ),
                     ),
@@ -93,7 +93,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     height: 90,
                     decoration: const BoxDecoration(
                       image: DecorationImage(
-                        image: AssetImage('images/papel.png'),
+                        image: AssetImage('assets/images/papel.png'),
                         fit: BoxFit.contain,
                       ),
                     ),
@@ -109,7 +109,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     height: 90,
                     decoration: const BoxDecoration(
                       image: DecorationImage(
-                        image: AssetImage('images/tesoura.png'),
+                        image: AssetImage('assets/images/tesoura.png'),
                         fit: BoxFit.contain,
                       ),
                     ),

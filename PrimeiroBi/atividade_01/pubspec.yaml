@@ -59,14 +59,7 @@ flutter:
 
 
   assets:
-      - assets/images/icons8-aperto-de-mãos-100.png
-      - assets/images/icons8-perder-48.png
-      - assets/images/icons8-vitória-48.png
-      - assets/images/padrao.png
-      - assets/images/papel.png
-      - assets/images/pedra.png
-      - assets/images/tesoura.png
-
+    - assets/images/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
